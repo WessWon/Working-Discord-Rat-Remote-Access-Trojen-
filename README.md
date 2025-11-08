@@ -18,3 +18,20 @@ this is the list of commands that what they do
 .wl notepad.exe  → Remove program from blacklist
 .wl https://youtube.com → Remove website from blacklist
 .viewbl          → Show current blacklists
+
+
+
+
+
+
+┌────────────────────────────────────────────┐
+│  ⚠️ IRON-CLAD CONTRACT – TYPE “agree” TO DOWNLOAD ⚠️   │
+├────────────────────────────────────────────┤
+│  By typing the word “agree” below you:          │
+│  1. CONFIRM you are 18+                          │
+│  2. CONFIRM you own the PC you will run this on │
+│  3. ACCEPT 100% liability for EVERYTHING that   │
+│     happens after you click “Run”               │
+│  4. WAIVE any claim against me forever          │
+│  5. AGREE this chat log is court-proof evidence │
+└────────────────────────────────────────────┘
